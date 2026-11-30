@@ -1,0 +1,37 @@
+{
+  "faqs": [
+    {
+      "question": "¿Cómo me inscribo a un curso?",
+      "answer": "Da clic en cualquier curso del catálogo y luego en 'Inscribirme en Moodle'. Te llevará a nuestra plataforma cfphs.com donde completas tu registro y pago."
+    },
+    {
+      "question": "¿Los cursos otorgan certificación?",
+      "answer": "Sí, al concluir satisfactoriamente cada curso recibes un certificado digital emitido por el Centro de Formación Profesional y Humana Scorpius."
+    },
+    {
+      "question": "¿En qué modalidad se imparten los cursos?",
+      "answer": "Todos nuestros cursos son 100% en línea con sesiones síncronas mensuales. Puedes avanzar a tu propio ritmo entre sesiones."
+    },
+    {
+      "question": "¿Cuánto tiempo tengo para completar el curso?",
+      "answer": "Cada diplomado se compone de 4 módulos y 120 horas de acreditación. Tendrás acceso al contenido durante la duración total del programa."
+    },
+    {
+      "question": "¿Qué métodos de pago aceptan?",
+      "answer": "Aceptamos los métodos disponibles en nuestra plataforma cfphs.com: tarjeta de crédito/débito, transferencia y pagos en establecimientos. Consulta los detalles al momento de inscribirte."
+    },
+    {
+      "question": "¿Necesito conocimientos previos?",
+      "answer": "Cada curso especifica sus requisitos en la página de detalle. La mayoría están diseñados para profesionistas, docentes y estudiantes con interés genuino en el tema."
+    },
+    {
+      "question": "¿Cómo recibo soporte durante el curso?",
+      "answer": "Cuentas con acompañamiento del equipo docente vía WhatsApp y correo electrónico durante toda la duración del curso. Respondemos en horario hábil."
+    },
+    {
+      "_example": true,
+      "question": "Plantilla — ¿Pregunta de ejemplo? (esta entrada no se muestra)",
+      "answer": "Para agregar una nueva pregunta, copia este bloque, quita la línea \"_example\": true, y reemplaza pregunta y respuesta."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "moodleBaseUrl": "https://cfphs.com",
+  "courses": [
+    {
+      "id": "metodologia-investigacion",
+      "title": "Diplomado en Metodología de la Investigación",
+      "category": "Investigación",
+      "shortDescription": "Bases sólidas para diseñar, ejecutar y comunicar proyectos de investigación con rigor académico.",
+      "longDescription": "Diplomado dirigido a estudiantes de posgrado, docentes e investigadores que buscan adquirir o consolidar el dominio del proceso completo de investigación. Aborda desde la formulación del problema hasta la publicación de resultados, con énfasis en herramientas prácticas y aplicables a cualquier disciplina.",
+      "objectives": [
+        "Diseñar protocolos de investigación robustos y replicables",
+        "Aplicar técnicas de análisis cualitativo y cuantitativo",
+        "Redactar y publicar resultados con rigor académico"
+      ],
+      "program": [
+        { "module": 1, "title": "Fundamentos epistemológicos de la investigación" },
+        { "module": 2, "title": "Diseño y planificación del estudio" },
+        { "module": 3, "title": "Recolección y análisis de datos" },
+        { "module": 4, "title": "Redacción académica y publicación" }
+      ],
+      "instructor": {
+        "name": "Equipo CFPH Scorpius",
+        "title": "Centro de Formación Profesional y Humana",
+        "photo": "",
+        "bio": "Profesionales en activo con experiencia en investigación académica y aplicada."
+      },
+      "image": "assets/img/courses/metodologia-investigacion.jpeg",
+      "duration": "4 módulos · 120 h",
+      "modality": "Online con sesiones síncronas",
+      "certificate": true,
+      "price": { "currency": "MXN", "enrollment": 299, "monthly": 499, "months": 4 },
+      "mercadoPagoUrl": "https://mpago.la/1WVwUVa",
+      "moodleCourseId": null,
+      "moodleUrl": null,
+      "featured": true
+    },
+    {
+      "id": "ia-educacion",
+      "title": "Diplomado en Inteligencia Artificial aplicada a la Educación",
+      "category": "Educación",
+      "shortDescription": "Herramientas de IA para transformar la enseñanza, el aprendizaje y el diseño de experiencias educativas.",
+      "longDescription": "Diplomado dirigido a docentes, diseñadores instruccionales y líderes educativos. Aprenderás a integrar herramientas de IA generativa en planeación didáctica, evaluación, retroalimentación personalizada y producción de materiales. Enfoque ético y crítico del uso de IA en aula.",
+      "objectives": [
+        "Incorporar herramientas de IA en la planeación didáctica",
+        "Diseñar evaluaciones y retroalimentación asistidas por IA",
+        "Aplicar criterios éticos en el uso de IA en contextos educativos"
+      ],
+      "program": [
+        { "module": 1, "title": "Panorama de IA en educación" },
+        { "module": 2, "title": "Planeación didáctica con IA" },
+        { "module": 3, "title": "Evaluación y retroalimentación asistida" },
+        { "module": 4, "title": "Producción de materiales y consideraciones éticas" }
+      ],
+      "instructor": {
+        "name": "Equipo CFPH Scorpius",
+        "title": "Centro de Formación Profesional y Humana",
+        "photo": "",
+        "bio": "Profesionales en activo con experiencia en IA aplicada y pedagogía."
+      },
+      "image": "assets/img/courses/ia-educacion.jpeg",
+      "duration": "4 módulos · 120 h",
+      "modality": "Online con sesiones síncronas",
+      "certificate": true,
+      "price": { "currency": "MXN", "enrollment": 299, "monthly": 499, "months": 4 },
+      "mercadoPagoUrl": "https://mpago.la/1WVwUVa",
+      "moodleCourseId": null,
+      "moodleUrl": null,
+      "featured": true
+    },
+    {
+      "id": "diseno-instruccional",
+      "title": "Diplomado en Diseño Instruccional",
+      "category": "Pedagogía",
+      "shortDescription": "Diseña experiencias de aprendizaje efectivas con metodologías contemporáneas.",
+      "longDescription": "Aborda los modelos contemporáneos de diseño instruccional (ADDIE, SAM, Design Thinking aplicado a educación) y su uso práctico para crear cursos, talleres y experiencias formativas tanto presenciales como en línea.",
+      "objectives": [
+        "Aplicar modelos contemporáneos de diseño instruccional",
+        "Crear secuencias didácticas alineadas a objetivos de aprendizaje",
+        "Evaluar la efectividad de experiencias formativas"
+      ],
+      "program": [
+        { "module": 1, "title": "Modelos de diseño instruccional" },
+        { "module": 2, "title": "Diseño de objetivos y evaluaciones" },
+        { "module": 3, "title": "Producción de experiencias de aprendizaje" },
+        { "module": 4, "title": "Implementación y mejora continua" }
+      ],
+      "instructor": {
+        "name": "Equipo CFPH Scorpius",
+        "title": "Centro de Formación Profesional y Humana",
+        "photo": "",
+        "bio": "Profesionales en activo con experiencia en diseño pedagógico."
+      },
+      "image": "assets/img/courses/diseno-instruccional.jpeg",
+      "duration": "4 módulos · 120 h",
+      "modality": "Online con sesiones síncronas",
+      "certificate": true,
+      "price": { "currency": "MXN", "enrollment": 299, "monthly": 499, "months": 4 },
+      "mercadoPagoUrl": "https://mpago.la/1WVwUVa",
+      "moodleCourseId": null,
+      "moodleUrl": null,
+      "featured": true
+    },
+    {
+      "id": "arte-videojuegos",
+      "title": "Diplomado en Desarrollo de Arte para Videojuegos",
+      "category": "Arte digital",
+      "shortDescription": "Domina los fundamentos del arte digital aplicado al desarrollo de videojuegos, del concept al asset final.",
+      "longDescription": "Diplomado para creativos, ilustradores y aspirantes a artistas de videojuegos. Aborda dirección de arte, concept art, diseño de personajes y entornos, técnica digital y producción de assets listos para integración en motores de juego.",
+      "objectives": [
+        "Aplicar dirección de arte coherente para un proyecto de videojuego",
+        "Desarrollar concept art de personajes y entornos",
+        "Producir assets digitales optimizados para motores de juego"
+      ],
+      "program": [
+        { "module": 1, "title": "Dirección de arte y referencia visual" },
+        { "module": 2, "title": "Concept art: personajes y criaturas" },
+        { "module": 3, "title": "Diseño de entornos y mundos" },
+        { "module": 4, "title": "Producción de assets y pipeline" }
+      ],
+      "instructor": {
+        "name": "Equipo CFPH Scorpius",
+        "title": "Centro de Formación Profesional y Humana",
+        "photo": "",
+        "bio": "Profesionales en activo en industria de videojuegos y arte digital."
+      },
+      "image": "assets/img/courses/arte-videojuegos.jpeg",
+      "duration": "4 módulos · 120 h",
+      "modality": "Online con sesiones síncronas",
+      "certificate": true,
+      "price": { "currency": "MXN", "enrollment": 299, "monthly": 499, "months": 4 },
+      "mercadoPagoUrl": "https://mpago.la/1WVwUVa",
+      "moodleCourseId": null,
+      "moodleUrl": null,
+      "featured": true
+    }
+    ,
+{
+  "id": "liderazgo-emociones",
+  "title": "Diplomado en Liderazgo y Manejo de las Emociones",
+  "category": "Liderazgo",
+  "shortDescription": "Desarrolla habilidades de liderazgo e inteligencia emocional para inspirar equipos y generar un impacto positivo.",
+  "longDescription": "Diplomado dirigido a profesionales, líderes, docentes, emprendedores y personas interesadas en fortalecer sus habilidades de liderazgo y manejo de las emociones. Aprenderás estrategias prácticas para desarrollar tu inteligencia emocional, mejorar la comunicación, resolver conflictos y liderar con propósito en cualquier entorno.",
+  "objectives": [
+    "Desarrollar habilidades de liderazgo con enfoque humano",
+    "Fortalecer la inteligencia emocional y la autogestión",
+    "Aplicar estrategias para resolver conflictos y motivar equipos"
+  ],
+  "program": [
+    {
+      "module": 1,
+      "title": "Fundamentos del liderazgo"
+    },
+    {
+      "module": 2,
+      "title": "Inteligencia emocional en el liderazgo"
+    },
+    {
+      "module": 3,
+      "title": "Estrategias de manejo de emociones en el entorno laboral"
+    },
+    {
+      "module": 4,
+      "title": "Desarrollo personal y profesional del líder"
+    }
+  ],
+  "instructor": {
+    "name": "Equipo CFPH Scorpius",
+    "title": "Centro de Formación Profesional y Humana",
+    "photo": "",
+    "bio": "Profesionales especializados en liderazgo, desarrollo humano e inteligencia emocional."
+  },
+  "image": "assets/img/courses/liderazgo-emociones.jpeg",
+  "duration": "4 módulos · 120 h",
+  "modality": "Online con sesiones síncronas",
+  "certificate": true,
+  "price": {
+    "currency": "MXN",
+    "enrollment": 299,
+    "monthly": 499,
+    "months": 4
+  },
+  "mercadoPagoUrl": "https://mpago.la/1WVwUVa",
+  "moodleCourseId": null,
+  "moodleUrl": null,
+  "featured": true
+},
+{
+  "id": "programacion-python",
+  "title": "Diplomado en Programación Básica con Python",
+  "category": "Programación",
+  "shortDescription": "Aprende programación desde cero utilizando Python y desarrolla habilidades para crear soluciones reales.",
+  "longDescription": "Diplomado dirigido a estudiantes, profesionistas y cualquier persona interesada en iniciar su camino en la programación. Aprenderás los fundamentos de Python, estructuras de control, funciones, manejo de archivos y desarrollarás un proyecto integrador aplicando todos los conocimientos adquiridos.",
+  "objectives": [
+    "Comprender los fundamentos de la programación con Python",
+    "Desarrollar programas utilizando estructuras, funciones y archivos",
+    "Construir un proyecto completo aplicando las mejores prácticas"
+  ],
+  "program": [
+    {
+      "module": 1,
+      "title": "Introducción a la programación y a Python"
+    },
+    {
+      "module": 2,
+      "title": "Estructuras básicas de programación"
+    },
+    {
+      "module": 3,
+      "title": "Funciones, colecciones y manejo de archivos"
+    },
+    {
+      "module": 4,
+      "title": "Proyecto final integrador"
+    }
+  ],
+  "instructor": {
+    "name": "Equipo CFPH Scorpius",
+    "title": "Centro de Formación Profesional y Humana",
+    "photo": "",
+    "bio": "Profesionales especializados en desarrollo de software y enseñanza de programación."
+  },
+  "image": "assets/img/courses/programacion-python.jpeg",
+  "duration": "4 módulos · 120 h",
+  "modality": "Online con sesiones síncronas",
+  "certificate": true,
+  "price": {
+    "currency": "MXN",
+    "enrollment": 299,
+    "monthly": 499,
+    "months": 4
+  },
+  "mercadoPagoUrl": "https://mpago.la/1WVwUVa",
+  "moodleCourseId": null,
+  "moodleUrl": null,
+  "featured": true
+  }
+  ]
+}

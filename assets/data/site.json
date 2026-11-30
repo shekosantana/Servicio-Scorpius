@@ -1,0 +1,18 @@
+{
+  "whatsapp": {
+    "number": "523329781642",
+    "display": "+52 33 2978 1642",
+    "defaultMessage": "Hola Scorpius, me interesa uno de sus cursos"
+  },
+  "email": "direccion@cfphs.com ",
+  "address": {
+    "display": "Guadalajara, Jalisco."
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61561206802483",
+    "instagram": "https://www.instagram.com/cfphscorpius/"
+  },
+  "formspree": {
+    "endpoint": "https://formspree.io/f/mzeplzrk"
+  }
+}

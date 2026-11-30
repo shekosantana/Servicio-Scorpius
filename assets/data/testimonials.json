@@ -1,0 +1,20 @@
+{
+  "testimonials": [
+    {
+      "test": true,
+      "id": "t-template-1",
+      "name": "Nombre y Apellido",
+      "course": "Diplomado en Metodología de la Investigación",
+      "photo": "assets/img/testimonials/<id>.webp",
+      "quote": "Plantilla. Para agregar un testimonio real, copia este bloque, quita la línea \"_example\": true y reemplaza todos los campos con datos reales. Si dejas \"photo\" vacío, se mostrará la inicial del nombre sobre fondo navy."
+    },
+    {
+      "test": true,
+      "id": "t-template-2",
+      "name": "Otra Persona",
+      "course": "Diplomado en IA aplicada a la Educación",
+      "photo": "",
+      "quote": "Otra plantilla más, sin foto. Borra ambas plantillas y agrega los testimonios reales. Mientras todos los testimonios tengan \"_example\": true, la sección 'Voces de alumnos' permanecerá oculta en el sitio."
+    }
+  ]
+}

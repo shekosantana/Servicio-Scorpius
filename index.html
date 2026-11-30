@@ -1,0 +1,494 @@
+<!--
+   =====================================================================
+   Scorpius — Landing oficial
+   ---------------------------------------------------------------------
+   Este es el archivo principal del sitio. Si vienes a editar contenido,
+   antes de tocar este archivo revisa si lo que necesitas cambiar está
+   en assets/data/*.json — la mayoría del contenido vive ahí.
+
+   Lo que SÍ se edita aquí:
+   • Título de la pestaña del navegador (<title>)
+   • Descripción para Google (<meta name="description">)
+   • Texto grande del hero
+   • Orden de las secciones (mueve los <section>)
+
+   Lo que se edita en JSON (NO aquí):
+   • Cursos del catálogo  → assets/data/courses.json
+   • Contacto, WhatsApp   → assets/data/site.json
+   • Preguntas frecuentes → assets/data/faqs.json
+   • Testimonios          → assets/data/testimonials.json
+
+   Ver README.md para guía paso a paso.
+   =====================================================================
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- Título de la pestaña del navegador (también lo usa Google) -->
+  <title>Scorpius — Cursos en línea de investigación, IA y pedagogía</title>
+
+  <!-- Descripción que aparece en resultados de Google -->
+  <meta name="description" content="Centro de Formación Profesional y Humana Scorpius. Cursos de metodología de la investigación, IA aplicada y diseño instruccional. 100% online con certificación.">
+  <meta name="keywords" content="cursos en línea, metodología investigación, IA investigación, diseño instruccional, formación profesional, Scorpius CFPH, Guadalajara">
+  <meta name="author" content="Centro de Formación Profesional y Humana Scorpius">
+
+  <link rel="icon" type="image/png" href="assets/img/Icono.png">
+  <link rel="apple-touch-icon" href="assets/img/Icono.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/theme.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Scorpius CFPH">
+  <meta property="og:title" content="Scorpius — Cursos en línea de investigación, IA y pedagogía">
+  <meta property="og:description" content="Centro de Formación Profesional y Humana. Cursos 100% online con certificación.">
+  <meta property="og:image" content="assets/img/LogoMain.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Scorpius — Cursos en línea con certificación">
+  <meta name="twitter:description" content="Centro de Formación Profesional y Humana. Cursos 100% online.">
+  <meta name="twitter:image" content="assets/img/LogoMain.png">
+
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Centro de Formación Profesional y Humana Scorpius",
+    "alternateName": "CFPH Scorpius",
+    "logo": "assets/img/LogoMain.png",
+    "email": "cfphscorpius@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Garibaldi 1696",
+      "addressLocality": "Guadalajara",
+      "addressRegion": "Jalisco",
+      "postalCode": "44600",
+      "addressCountry": "MX"
+    },
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61561206802483",
+      "https://www.instagram.com/cfphscorpius/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- =================================================================== -->
+  <!-- NAVBAR (barra superior fija)                                        -->
+  <!-- - Logo: cambiar la imagen en assets/img/LogoMain2.png                -->
+  <!-- - Links del menú: editar los <li> de la lista                       -->
+  <!-- - Botón WhatsApp: su URL viene de site.json (data-site="...")       -->
+  <!-- =================================================================== -->
+  <header id="site-header">
+    <nav class="navbar navbar-expand-lg fixed-top" data-state="transparent" aria-label="Navegación principal">
+      <div class="container-fluid container-xl">
+        <a class="navbar-brand" href="#hero">
+          <img src="assets/img/LogoMain2.png" alt="Scorpius — Centro de Formación Profesional y Humana" height="44">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainNav" aria-controls="mainNav" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="mainNav" aria-labelledby="mainNavLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="mainNavLabel">Menú</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item"><a class="nav-link" href="https://cfphs.com/index.php">Ir a Moodle</a></li>
+              <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+              <li class="nav-item"><a class="nav-link" href="#sobre">Sobre nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+              <li class="nav-item ms-lg-2">
+                <a class="btn-primary-amber" href="#" data-site="whatsapp.url" target="_blank" rel="noopener">
+                  WhatsApp
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =================================================================== -->
+    <!-- HERO (la primera pantalla con el título grande)                     -->
+    <!-- - Para cambiar el título, edita el <h1>                             -->
+    <!-- - La palabra resaltada en ámbar va dentro de <span class="accent">  -->
+    <!-- - El "4+ cursos activos" se actualiza solo desde courses.json       -->
+    <!-- =================================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container-fluid container-xl hero-inner">
+        <span class="tag-pill">Centro de Formación · CFPH</span>
+        <h1 class="hero-title">Tu siguiente nivel <span class="accent">empieza aquí.</span></h1>
+        <p class="hero-sub">Formación profesional y humana en investigación, IA aplicada y pedagogía. Aprende a tu ritmo, certifícate y crece.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary-amber" href="#catalogo">Ver catálogo →</a>
+          <a class="btn-ghost" href="#video">Ver presentación</a>
+        </div>
+        <div class="hero-trust" role="list">
+          <div class="trust-item" role="listitem">
+            <strong data-trust="course-count">4+</strong>
+            <span>cursos activos</span>
+          </div>
+          <div class="trust-item" role="listitem">
+            <strong>100%</strong>
+            <span>online</span>
+          </div>
+          <div class="trust-item" role="listitem">
+            <strong>Cert.</strong>
+            <span>al concluir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIDEO INSTITUCIONAL                                                 -->
+    <!-- Para cambiar el video: reemplaza el archivo en assets/video/        -->
+    <!-- y actualiza la ruta del <source>                                    -->
+    <!-- =================================================================== -->
+    <section id="video" class="section section-light">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">Conócenos</span>
+          <h2>Una invitación de Scorpius</h2>
+          <p>Te contamos quiénes somos, qué hacemos y cómo lo hacemos.</p>
+        </header>
+        <div class="video-wrap">
+          <video id="presentation-video" controls playsinline preload="metadata" poster="assets/img/header-33.png">
+            <source src="assets/video/Video-Scorpius.mp4" type="video/mp4">
+            Tu navegador no soporta video HTML5.
+            <a href="assets/video/Video-Scorpius.mp4">Descarga el video</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- BENEFICIOS — "¿Por qué Scorpius?"                                   -->
+    <!-- Son 4 ventajas. Para cambiarlos, edita cada <article class="benefit"> -->
+    <!-- =================================================================== -->
+    <section id="beneficios" class="section section-cream">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">¿Por qué Scorpius?</span>
+          <h2>Aprendizaje diseñado para tu siguiente paso</h2>
+        </header>
+        <div class="benefits-grid">
+          <article class="benefit">
+            <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M9 3h6l3 7l-6 2l-6 -2z"/><path d="M12 12l-3 -9"/><path d="M15 11l-3 -8"/><path d="M12 19.5l-3 1.5l.5 -3.5l-2 -2l3 -.5l1.5 -3l1.5 3l3 .5l-2 2l.5 3.5z"/></svg>
+            <h3>Certificación reconocida</h3>
+            <p>Al concluir cada curso recibes un certificado emitido por el Centro de Formación Profesional y Humana Scorpius.</p>
+          </article>
+          <article class="benefit">
+            <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <h3>100% online y flexible</h3>
+            <p>Accede desde cualquier dispositivo, a tu ritmo, sin horarios fijos. Tú decides cuándo y dónde aprender.</p>
+          </article>
+          <article class="benefit">
+            <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 21v-2a4 4 0 0 0 -3 -3.85"/></svg>
+            <h3>Instructores expertos</h3>
+            <p>Profesionales en activo con experiencia académica y trayectoria práctica en investigación, IA y pedagogía.</p>
+          </article>
+          <article class="benefit">
+            <svg class="benefit-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M3 21l3 -3l3 3"/><path d="M6 18v-9"/><path d="M9 6l3 -3l3 3"/><path d="M12 3v18"/><path d="M15 18l3 -3l3 3"/><path d="M18 15v-3"/></svg>
+            <h3>Acompañamiento personal</h3>
+            <p>Equipo docente disponible vía WhatsApp y correo durante todo el curso. No estás solo en el proceso.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CATÁLOGO DE CURSOS                                                  -->
+    <!-- Las tarjetas se pintan automáticamente desde courses.json           -->
+    <!-- Para editar cursos: assets/data/courses.json                         -->
+    <!-- Para cambiar diseño visual: assets/css/styles.css                    -->
+    <!-- =================================================================== -->
+    <section id="catalogo" class="section section-light">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">Nuestra oferta</span>
+          <h2>Catálogo de cursos</h2>
+          <p>Programas diseñados para acelerar tu carrera profesional, académica e investigativa.</p>
+        </header>
+
+        <div class="courses-carousel">
+          <button class="courses-arrow courses-arrow-prev" type="button" aria-label="Curso anterior">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+
+          <div class="courses-track" id="courses-track" role="region" aria-label="Carrusel de cursos">
+            <!-- Fallback estático visible cuando JS no se ejecuta (file://) -->
+            <div class="data-fallback" data-static-fallback>
+              <p class="fallback-title">⚠ El catálogo no pudo cargarse.</p>
+              <p>Si abriste este archivo con doble-click, los módulos del navegador están bloqueados. Sirve esta carpeta con HTTP:</p>
+              <pre><code>python -m http.server 8000</code></pre>
+              <p>Luego abre <a href="http://localhost:8000">http://localhost:8000</a>.</p>
+            </div>
+          </div>
+
+          <button class="courses-arrow courses-arrow-next" type="button" aria-label="Siguiente curso">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SOBRE SCORPIUS — Misión y Visión                                    -->
+    <!-- Edita directamente los textos dentro de los <article>               -->
+    <!-- =================================================================== -->
+    <section id="sobre" class="section section-dark">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">Sobre Scorpius</span>
+          <h2>Formación profesional y humana, con propósito</h2>
+        </header>
+        <div class="sobre-grid">
+          <article class="sobre-card">
+            <div class="sobre-card-icon" aria-hidden="true">◆</div>
+            <h3>Misión</h3>
+            <p>Proporcionar una formación integral y de calidad que fomente el desarrollo profesional y personal de nuestros estudiantes. Preparamos individuos competentes y éticos, equipados con las habilidades y conocimientos necesarios para enfrentar los desafíos del mercado laboral y contribuir positivamente a la sociedad.</p>
+          </article>
+          <article class="sobre-card">
+            <div class="sobre-card-icon" aria-hidden="true">✦</div>
+            <h3>Visión</h3>
+            <p>Ser referencia en formación profesional y humana, distinguidos por el compromiso con la innovación, la excelencia formativa y la responsabilidad social. Aspiramos a inspirar y transformar vidas, creando impacto duradero en el desarrollo de nuestros estudiantes y en la sociedad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- OBJETIVOS INSTITUCIONALES (6 valores con íconos)                    -->
+    <!-- Para cambiar texto: edita cada <article class="objective">          -->
+    <!-- Para cambiar ícono: copia uno de https://tabler-icons.io            -->
+    <!-- =================================================================== -->
+    <section id="objetivos" class="section section-light">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">Nuestros pilares</span>
+          <h2>Objetivos institucionales</h2>
+        </header>
+        <div class="objectives-grid">
+          <article class="objective">
+            <svg class="objective-icon" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M5.931 6.936l1.275 4.249m5.607 5.609l4.251 1.275"/><path d="M11.683 12.317l5.759 -5.759"/><circle cx="5.5" cy="5.5" r="1.5"/><circle cx="18.5" cy="5.5" r="1.5"/><circle cx="18.5" cy="18.5" r="1.5"/><circle cx="8.5" cy="15.5" r="4.5"/></svg>
+            <h3>Mejorar la calidad educativa</h3>
+            <p>Incorporar nuevas tecnologías y metodologías de enseñanza que respondan a las necesidades actuales del mercado laboral.</p>
+          </article>
+          <article class="objective">
+            <svg class="objective-icon" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M3 3v18h18"/><path d="M20 18v3"/><path d="M16 16v5"/><path d="M12 13v8"/><path d="M8 16v5"/><path d="M3 11c6 0 5 -5 9 -5s3 5 9 5"/></svg>
+            <h3>Promover el desarrollo integral</h3>
+            <p>Implementar talleres y actividades que promuevan habilidades blandas como liderazgo, trabajo en equipo, comunicación y ética profesional.</p>
+          </article>
+          <article class="objective">
+            <svg class="objective-icon" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065z"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3>Fomentar inclusión y diversidad</h3>
+            <p>Asegurar un entorno de aprendizaje inclusivo y equitativo para todos los estudiantes, independientemente de su origen.</p>
+          </article>
+          <article class="objective">
+            <svg class="objective-icon" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M20 19l-8 -5.5l-8 5.5"/><path d="M12 4v9.5"/><circle cx="12" cy="4" r="1"/><circle cx="4" cy="19" r="1"/><circle cx="20" cy="19" r="1"/></svg>
+            <h3>Innovación tecnológica</h3>
+            <p>Programas de formación en línea para que los estudiantes accedan desde cualquier lugar y en cualquier momento.</p>
+          </article>
+          <article class="objective">
+            <svg class="objective-icon" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><circle cx="12" cy="12" r="9"/><path d="M10 16.5l2 -3l2 3m-2 -3v-2l3 -1m-6 0l3 1"/><circle cx="12" cy="7.5" r=".5" fill="currentColor"/></svg>
+            <h3>Responsabilidad social</h3>
+            <p>Programas educativos que promueven la conciencia y prácticas ambientales y sociales responsables.</p>
+          </article>
+          <article class="objective">
+            <svg class="objective-icon" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M0 0h24v24H0z" stroke="none"/><path d="M9 3h6l3 7l-6 2l-6 -2z"/><path d="M12 12l-3 -9"/><path d="M15 11l-3 -8"/><path d="M12 19.5l-3 1.5l.5 -3.5l-2 -2l3 -.5l1.5 -3l1.5 3l3 .5l-2 2l.5 3.5z"/></svg>
+            <h3>Evaluación y mejora continua</h3>
+            <p>Sistemas de evaluación y retroalimentación constantes para medir la efectividad y mejorar nuestros programas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TESTIMONIOS                                                         -->
+    <!-- Si no hay testimonios reales en testimonials.json, esta sección     -->
+    <!-- se oculta automáticamente.                                          -->
+    <!-- Para agregar testimonios: assets/data/testimonials.json             -->
+    <!-- =================================================================== -->
+    <section id="testimonios" class="section section-cream">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">Voces de alumnos</span>
+          <h2>Quienes ya transformaron su camino</h2>
+        </header>
+        <div class="testimonials-grid" id="testimonials-grid">
+          <!-- Inyectado por testimonials.js. Si testimonials.json está vacío, la sección se oculta. -->
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- =================================================================== -->
+    <!-- FAQ — Preguntas frecuentes                                          -->
+    <!-- Las preguntas se cargan desde assets/data/faqs.json                  -->
+    <!-- =================================================================== -->
+    <section id="faq" class="section section-light">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Resuelve tus dudas antes de inscribirte</h2>
+        </header>
+        <div class="faq-list" id="faq-list">
+          <!-- Inyectado por faqs.js desde assets/data/faqs.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CONTACTO — Formulario y datos directos                              -->
+    <!-- - Datos a la derecha (email, WhatsApp, dirección) vienen de         -->
+    <!--   site.json y se rellenan con data-site="..."                       -->
+    <!-- - El formulario envía a Formspree (configurar en site.json)         -->
+    <!-- - El menú "Curso de interés" se llena solo desde courses.json       -->
+    <!-- =================================================================== -->
+    <section id="contacto" class="section section-dark">
+      <div class="container-fluid container-xl">
+        <header class="section-title">
+          <span class="eyebrow">¿Tienes dudas?</span>
+          <h2>Hablemos</h2>
+          <p>Escríbenos y resolveremos todas tus preguntas sobre los cursos, inscripciones y certificaciones.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="cf-name">Nombre completo</label>
+              <input id="cf-name" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="form-row">
+              <label for="cf-email">Correo electrónico</label>
+              <input id="cf-email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="form-row">
+              <label for="cf-course">Curso de interés</label>
+              <select id="cf-course" name="course" required>
+                <option value="">Selecciona un curso</option>
+                <!-- inyectado por contact.js -->
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="cf-message">Mensaje</label>
+              <textarea id="cf-message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary-amber">Enviar mensaje →</button>
+            <p id="cf-status" class="cf-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-info">
+            <h3>Estamos para ayudarte</h3>
+            <p class="contact-info-row">
+              <strong>Correo</strong>
+              <a href="#" data-site="email.url"><span data-site="email.display"></span></a>
+            </p>
+            <p class="contact-info-row">
+              <strong>WhatsApp</strong>
+              <a href="#" data-site="whatsapp.url" target="_blank" rel="noopener"><span data-site="whatsapp.display"></span></a>
+            </p>
+            <p class="contact-info-row">
+              <strong>Dirección</strong>
+              <span data-site="address.display"></span>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =================================================================== -->
+  <!-- FOOTER (pie de página)                                              -->
+  <!-- - Logo y descripción institucional                                   -->
+  <!-- - Links de navegación (anclas a las secciones)                       -->
+  <!-- - Redes sociales: las URL vienen de site.json                        -->
+  <!-- - El año del copyright se actualiza solo                             -->
+  <!-- =================================================================== -->
+  <footer id="site-footer">
+    <div class="container-fluid container-xl footer-inner">
+      <div class="footer-col footer-brand">
+        <img src="assets/img/LogoMain2.png" alt="Scorpius" height="48">
+        <p>Centro de Formación Profesional y Humana. Transformando tu futuro, potenciando tu talento.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#sobre">Sobre nosotros</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <ul class="footer-social">
+          <li><a href="#" data-site="social.facebook" target="_blank" rel="noopener"><i aria-hidden="true">f</i> Facebook</a></li>
+          <li><a href="#" data-site="social.instagram" target="_blank" rel="noopener"><i aria-hidden="true">@</i> Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Aviso de privacidad</a></li>
+        </ul>
+        <p class="footer-address" data-site="address.display"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="footer-year"></span> Centro de Formación Profesional y Humana Scorpius. Todos los derechos reservados.</p>
+    </div>
+
+    <script>
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <!-- WhatsApp flotante (botón verde redondo en esquina inferior derecha)
+       El href se rellena automáticamente desde site.json. -->
+  <a id="wa-float" class="wa-float"
+     href="#" data-site="whatsapp.url"
+     target="_blank" rel="noopener"
+     aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16 .5C7.4.5.5 7.4.5 16c0 2.8.7 5.5 2.1 7.9L.5 31.5l7.8-2c2.3 1.3 4.9 1.9 7.7 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.5 16 .5zm0 28.4c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5C3.8 20.9 3.1 18.5 3.1 16 3.1 8.9 8.9 3.1 16 3.1S28.9 8.9 28.9 16 23.1 28.9 16 28.9zm7.1-9.7c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.3 1.6-.2.3-.5.3-.9.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.2-2.7-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.2-.4.4-.6.1-.3.1-.5 0-.7-.1-.2-.9-2.2-1.3-3-.3-.8-.7-.7-.9-.7h-.7c-.3 0-.7.1-1 .5-.3.4-1.3 1.3-1.3 3.2 0 1.9 1.4 3.7 1.5 4 .2.3 2.7 4.1 6.5 5.7 2.3 1 3.2 1.1 4.4.9.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5z"/>
+    </svg>
+  </a>
+
+  <!-- Placeholder donde courses.js monta el modal -->
+  <div id="course-modal-placeholder"></div>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+
+  <!-- Módulos de la app -->
+  <script type="module" src="assets/js/site.js?v=3"></script>
+  <script type="module" src="assets/js/navbar.js?v=3"></script>
+  <script type="module" src="assets/js/courses.js?v=5"></script>
+  <script type="module" src="assets/js/testimonials.js?v=3"></script>
+  <script type="module" src="assets/js/faqs.js?v=3"></script>
+  <script type="module" src="assets/js/contact.js?v=3"></script>
+</body>
+</html>

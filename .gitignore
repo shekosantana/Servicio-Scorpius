@@ -1,0 +1,20 @@
+# Brainstorming artifacts
+.superpowers/
+
+# Playwright test artifacts
+.playwright-mcp/
+
+# Backups locales (zips de la carpeta del proyecto)
+*.7z
+*.zip
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
